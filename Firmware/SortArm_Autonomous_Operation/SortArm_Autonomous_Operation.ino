@@ -1,7 +1,7 @@
 /*
  * SortArm-6DOF: Autonomous Sorting Cell Firmware
  * Course: Robotics (EEP 433) - Faculty of Engineering, Alexandria University
- * Author: Abd El-Rhman Muhammad Saad (ID: 19017058)
+ * Author: Abd El-Rhman Muhammad Saad (Team 5)
  * 
  * System Architecture:
  *   - IR Sensor: Digital Pin 2 (Active LOW on colored/black box detection)

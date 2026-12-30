@@ -1,7 +1,7 @@
 /*
  * SortArm-6DOF: Interactive Joint Calibration & Serial Angle Sweep
  * Course: Robotics (EEP 433) - Faculty of Engineering, Alexandria University
- * Author: Abd El-Rhman Muhammad Saad (ID: 19017058)
+ * Author: Abd El-Rhman Muhammad Saad (Team 5)
  * 
  * Hardware Pinout:
  *   S1 (Base Yaw):       Pin 3  (PWM)
@@ -152,8 +152,7 @@ void loop() {
 void serialEvent() {
   while (Serial.available()) {
     char inChar = (char)Serial.read();
-    if (inChar == '
-' || inChar == '') {
+    if (inChar == '\n' || inChar == '\r') {
       stringComplete = true;
     } else {
       inputString += inChar;

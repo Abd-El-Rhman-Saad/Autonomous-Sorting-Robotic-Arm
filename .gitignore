@@ -1,0 +1,120 @@
+# =====================================================================
+# .gitignore — Autonomous-Sorting-Robotic-Arm
+# Covers: Arduino/C++, ROS 2 (ament_python), MATLAB/Simulink, OS artefacts
+# =====================================================================
+
+# ---------------- Arduino / C++ ----------------
+# Arduino IDE build outputs
+build/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.a
+
+# Arduino cache / temp directories
+.arduino15/
+libraries/
+
+# CMake build artefacts (if used alongside ROS 2 / ament_cmake)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install/
+log/
+*.cmake
+
+# ---------------- ROS 2 (ament_python) ----------------
+# colcon build output
+build/
+install/
+log/
+
+# Python byte-code and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+*.egg
+
+# RViz session Zone.Identifier (Windows Download metadata — already in repo but should not be re-added)
+*.rvizZone.Identifier
+*.pyZone.Identifier
+*.yamlZone.Identifier
+*.xmlZone.Identifier
+*:Zone.Identifier
+*Zone.Identifier
+
+# ---------------- MATLAB / Simulink ----------------
+# Autosave and backup files
+*.asv
+*.autosave
+*.m~
+
+# Compiled MEX binaries
+*.mex*
+*.mexw32
+*.mexw64
+*.mexmaci64
+*.mexglx
+*.mexa64
+
+# Simulink code-generation and cache directories
+slprj/
+codegen/
+*.slxc
+*.slxp
+
+# MATLAB data files (generated/temporary)
+*.mldatx
+*.mat
+
+# MATLAB Publish output
+html/
+
+# Simulink build artefacts
+work/
+
+# ---------------- OS Artefacts ----------------
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+$RECYCLE.BIN/
+Zone.Identifier
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.directory
+
+# ---------------- Large Media (use Git LFS or external hosting) ----------------
+# Videos over practical GitHub push limits — track individually with Git LFS if needed
+# Uncomment the lines below to block accidental commits of large video files:
+# *.mp4
+# *.avi
+# *.mov
+# *.mkv
+
+# Extra-To-Review contains development/review files not part of the main release.
+# They are intentionally left uncommitted unless Abd El-Rhman explicitly decides to include them.
+Extra-To-Review/
+
+# ---------------- Editor / IDE ----------------
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+qa/
