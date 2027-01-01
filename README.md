@@ -375,7 +375,7 @@ The system was physically assembled and tested on hardware. Performance observat
 8. **ROS 2 build not run-checked:** `colcon build` and RViz launch have not been run-checked in this repository, and the MoveIt config package (`SRDF` / `demo.launch.py`) is not included. Package name `test_description` is a Fusion exporter default.
 9. **Simscape results not tabulated:** The Simscape Multibody motion-actuated multibody model demonstrates prescribed joint motion and gravitational loading; quantitative output data are not tabulated in the booklet.
 10. **Individual sub-roles of 7 team members:** Specific contributions of each of the 7 non-lead team members are not itemized in the booklet text — noted explicitly in §1.
-11. **Large media files excluded from GitHub:** Local-only videos (not included) range from 2.36 MB to 37.63 MB; the MATLAB demo video is 21.24 MB. Files over 50 MB cannot be pushed without Git LFS. See §12.
+11. **Large media files excluded from GitHub:** Local-only videos (not included) range from 2.36 MB to 37.63 MB; the MATLAB demo video is 21.24 MB. GitHub warns at 50 MB and blocks at 100 MB. See §12.
 
 ---
 
